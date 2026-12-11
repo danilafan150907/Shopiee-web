@@ -24,14 +24,14 @@ const products = [
     image: "media/towels.jpg", // можно заменить на другое изображение
     imageWebp: "media/towels.webp"
   },
-  {
+ {
     id: 4,
-    name: "Набор кухонных полотенец",
-    description: "100% хлопок, 4 шт. в упаковке.",
-    price: 590,
-    image: "media/towels.jpg", // можно заменить на другое изображение
-    imageWebp: "media/towels.webp"
-  }
+    name:  "Набор кухонных полотенец (премиум)",
+    description:  "Мягкие полотенца с узором, 4 шт. в упаковке. ",
+    price: 790,
+    image:  "media/towels.jpg",
+    imageWebp:  "media/towels.webp"
+}
 ];
 
 // Состояние корзины
